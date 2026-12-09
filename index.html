@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marcos Daniel González — Python Backend Engineer</title>
+  <meta name="description" content="Python backend engineer with 13 years in software. FastAPI, Django, PostgreSQL, data pipelines and LLM-powered APIs. Remote from Argentina (GMT-3).">
+  <meta property="og:title" content="Marcos Daniel González — Python Backend Engineer">
+  <meta property="og:description" content="FastAPI · Django · PostgreSQL · AI-powered APIs. Remote from Argentina.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply the saved theme before the page paints, so there is no flash
+    try { var t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top">Marcos Daniel González</a>
+      <button class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="#about" data-i18n="nav.about"></a>
+        <a href="#work" data-i18n="nav.work"></a>
+        <a href="#ai" data-i18n="nav.ai"></a>
+        <a href="#experience" data-i18n="nav.experience"></a>
+        <a href="#contact" data-i18n="nav.contact"></a>
+        <a class="btn btn--solid btn--sm" id="nav-email" data-i18n="nav.email"></a>
+        <button class="lang" id="lang-btn" aria-label="Change language">ES</button>
+        <button class="theme" id="theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="mono hero__tag" data-i18n="hero.tag"></p>
+          <h1 data-i18n="hero.title"></h1>
+          <p class="hero__lead" data-i18n="hero.lead"></p>
+          <div class="hero__actions">
+            <a class="btn btn--accent" href="#work" data-i18n="hero.ctaWork"></a>
+            <a class="btn btn--ghost" id="hero-email" data-i18n="hero.ctaEmail"></a>
+            <a class="btn btn--ghost" id="hero-cv" hidden data-i18n="nav.cv"></a>
+          </div>
+          <ul class="stats" id="stats"></ul>
+        </div>
+        <figure class="portrait">
+          <div class="portrait__frame" id="portrait"></div>
+          <figcaption class="mono" data-i18n="hero.caption"></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap narrow">
+        <p class="kicker mono" data-i18n="about.kicker"></p>
+        <h2 data-i18n="about.title"></h2>
+        <div id="about-text" class="prose"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="services">
+      <div class="wrap">
+        <p class="kicker mono" data-i18n="services.kicker"></p>
+        <h2 data-i18n="services.title"></h2>
+        <div class="cards" id="services-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <p class="kicker mono" data-i18n="work.kicker"></p>
+        <h2 data-i18n="work.title"></h2>
+        <p class="section__intro" data-i18n="work.intro"></p>
+        <div id="work-list" class="projects"></div>
+        <p class="soon mono" data-i18n="work.soon"></p>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="ai">
+      <div class="wrap">
+        <p class="kicker mono" data-i18n="ai.kicker"></p>
+        <h2 data-i18n="ai.title"></h2>
+        <div class="ai-grid" id="ai-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap narrow">
+        <p class="kicker mono" data-i18n="experience.kicker"></p>
+        <h2 data-i18n="experience.title"></h2>
+        <ol class="timeline" id="experience-list"></ol>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="skills">
+      <div class="wrap">
+        <p class="kicker mono" data-i18n="skills.kicker"></p>
+        <h2 data-i18n="skills.title"></h2>
+        <div class="skills" id="skills-list"></div>
+      </div>
+    </section>
+
+    <section class="section section--dark contact" id="contact">
+      <div class="wrap narrow">
+        <p class="kicker mono" data-i18n="contact.kicker"></p>
+        <h2 data-i18n="contact.title"></h2>
+        <p class="contact__text" data-i18n="contact.text"></p>
+        <ul class="contact__links" id="contact-links"></ul>
+        <p class="mono contact__langs" data-i18n="contact.languages"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© <span id="year"></span> Marcos Daniel González</span>
+      <span data-i18n="footer"></span>
+    </div>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
